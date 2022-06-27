@@ -8,4 +8,4 @@ Added Roadmap section to wiki. Here, progression of the project will be charted.
 
 Desperately need to figure someway to organize tasks. The problem is that many of them are concurrent and in different categories. Need to figure out what categories to put tasks in, hopefully the categories match the readme categories.
 
-Added LQR content from Capstone.
+Need to LQR content from Capstone.
