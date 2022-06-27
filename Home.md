@@ -1,1 +1,1 @@
-Welcome to the 2_Axis_Inverted_Pendulum wiki!
+Logs and high level systems documentation
