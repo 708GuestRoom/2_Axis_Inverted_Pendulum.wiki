@@ -6,4 +6,6 @@ Perhaps building the chassis and learning the controls and then experimenting wi
 
 Added Roadmap section to wiki. Here, progression of the project will be charted. Roadmap should contain high level steps of project. For example, stakeholder requirements -> budget -> etc. Roadmap should also contain low level, detailed steps of project. These low level steps should be grouped and added to the issues panel. This roadmap will be updated throughout the course of the project.
 
+Desperately need to figure someway to organize tasks. The problem is that many of them are concurrent and in different categories. Need to figure out what categories to put tasks in, hopefully the categories match the readme categories.
+
 Added LQR content from Capstone.
