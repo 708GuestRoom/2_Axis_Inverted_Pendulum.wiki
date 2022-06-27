@@ -4,6 +4,6 @@ Delineation of options towards the bottom of the ReadMe still feels jumbled.
 
 Perhaps building the chassis and learning the controls and then experimenting with code implementation (options 1, 2 ,3) is more efficient.
 
-Added Roadmap section to wiki. Here, progression of the project will be charted. 
+Added Roadmap section to wiki. Here, progression of the project will be charted. Roadmap should contain high level steps of project. For example, stakeholder requirements -> budget -> etc. Roadmap should also contain low level, detailed steps of project. These low level steps should be grouped and added to the issues panel. This roadmap will be updated throughout the course of the project.
 
 Added LQR content from Capstone.
