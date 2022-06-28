@@ -1,4 +1,4 @@
-Updated readme with contents ofproject. Still need to add some contents from the capstone project.
+Updated readme with contents of project. Still need to add some contents from the capstone project.
 
 Delineation of options towards the bottom of the ReadMe still feels jumbled.
 
