@@ -6,6 +6,8 @@ Hopefully there is a way to see the completed tasks as well as iterations of the
 
 I think the files in the repository as well as the Project will be organized by phase and iteration. 
 
+Systems concepts will be in the home page of the wiki as well as its own folder in <code>
+
 Phase 1:
 * Select CoreXY system
 * 
