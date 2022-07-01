@@ -1,0 +1,1 @@
+Separate the To Do list with the components list. Components in wiki and to do with projects?
