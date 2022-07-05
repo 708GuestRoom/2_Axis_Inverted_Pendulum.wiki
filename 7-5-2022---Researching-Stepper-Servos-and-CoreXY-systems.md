@@ -19,4 +19,8 @@ https://www.youtube.com/watch?v=et3oXoA2Hqo
 Best digital stepper driver:  
 KL-5056E  
   
-Apparently the teknics clearpath stepper-servo is a 'true' servo, whatever that means. Another 'true' servo is: NEMA 23 Integrated Easy Servo Motor 180w 3000rpm 0.6Nm from stepperonline. Both of the 'true' servos need be tuned by software.
+Apparently the teknics clearpath stepper-servo is a 'true' servo, whatever that means. Another 'true' servo is: NEMA 23 Integrated Easy Servo Motor 180w 3000rpm 0.6Nm from stepperonline. Both of the 'true' servos need be tuned by software.  
+  
+Final two:  
+https://www.amazon.com/gp/product/B079CCPCPQ?ie=UTF8&psc=1&linkCode=sl1&tag=clll016-20&linkId=99c066bc02caf6743c138cd685ae415c&language=en_US&ref_=as_li_ss_tl  
+https://www.omc-stepperonline.com/servo-motor-nema-23-integrated-easy-servo-motor-180w-3000rpm-0-6nm-84-98oz-in-20-50vdc-brushless-dc-servo-motor-isv57t-180
