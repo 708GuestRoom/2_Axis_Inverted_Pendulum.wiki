@@ -16,5 +16,4 @@ Video about different types of precision control.
 https://www.youtube.com/watch?v=p4ltHDpxrbI  
   
 Testing steppers:  
-
 https://www.youtube.com/watch?v=et3oXoA2Hqo
