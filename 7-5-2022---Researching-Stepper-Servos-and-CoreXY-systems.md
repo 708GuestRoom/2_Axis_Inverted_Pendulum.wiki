@@ -7,3 +7,5 @@ https://www.allaboutcircuits.com/tools/stepper-motor-calculator/
 http://docs.hevort.com/#/pages/component-selection?id=_2-xy-gantry
 
 http://docs.hevort.com/bom/BOM_XYHD12.htm
+
+Apparently the stepper-servos need to be tuned? The teknic stepper-servos come with special software to tune, need to look into how to tune the stepperonline stepper-servos.
