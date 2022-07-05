@@ -15,4 +15,6 @@ What about o-drive? DC motors with encoders and a controller that can accept ste
 Video about different types of precision control.  
 https://www.youtube.com/watch?v=p4ltHDpxrbI  
   
+Testing steppers:  
+
 https://www.youtube.com/watch?v=et3oXoA2Hqo
