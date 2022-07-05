@@ -16,4 +16,8 @@ Video about different types of precision control.
 https://www.youtube.com/watch?v=p4ltHDpxrbI  
   
 Testing steppers:  
-https://www.youtube.com/watch?v=et3oXoA2Hqo
+https://www.youtube.com/watch?v=et3oXoA2Hqo  
+  
+Best digital stepper driver:  
+KL-5056E
+
