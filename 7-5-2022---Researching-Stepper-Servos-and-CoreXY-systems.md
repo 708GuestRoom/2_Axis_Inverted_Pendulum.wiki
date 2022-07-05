@@ -13,4 +13,6 @@ Apparently the stepper-servos need to be tuned? The teknic stepper-servos come w
 What about o-drive? DC motors with encoders and a controller that can accept step and dir inputs. One disadvantage of this system is that the encoder is not enclosed like the stepper-servo. This can causes problems with the encoder's reliability. 
 
 Video about different types of precision control.  
-https://www.youtube.com/watch?v=p4ltHDpxrbI
+https://www.youtube.com/watch?v=p4ltHDpxrbI  
+  
+https://www.youtube.com/watch?v=et3oXoA2Hqo
