@@ -1,4 +1,4 @@
-Top to do: Setup up projects/issues/wiki, decide between servo and encoded stepper, simulink with arduino (LQR methodology)
+Top to do: Nail down what phase 1 is and input into projects/issues, lay out project components in Wiki, decide between servo and encoded stepper, simulink/matlab with arduino (LQR methodology)
 
 Issues will be tasks by phase  
   
