@@ -10,4 +10,6 @@ or
   
 Issues will be a consolidated log of progress  
   
-Should <>Code be organized by **phase** or by components? Seems like classically, it's separated by phase.
+Should <>Code be organized by **phase** or by components? Seems like classically, it's separated by phase.  
+ 
+Need to at least nail down LQR methodology before buying and building. Need to know system's position, velocity of base and angle, angular velocity of pendulum. 
