@@ -1,0 +1,11 @@
+Issues will be tasks  
+  
+Projects will be components  
+  
+or  
+  
+Projects will be tasks  
+  
+Wiki will be components  
+  
+Issues will be a consolidated log of Project progress for singular or group of tasks
