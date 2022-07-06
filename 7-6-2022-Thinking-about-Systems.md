@@ -12,4 +12,8 @@ Issues will be a consolidated log of progress
   
 Should <>Code be organized by **phase** or by components? Seems like classically, it's separated by phase.  
  
-Need to at least nail down LQR methodology before buying and building. Need to know system's position, velocity of base and angle, angular velocity of pendulum. 
+Need to at least nail down LQR methodology before buying and building. Need to know system's position, velocity of base and angle, angular velocity of pendulum.  
+  
+Of the two final options pointed out in the log from 7/5, the servo will be referred to as a servo and the stepper-servo will be referred to as an encoded stepper.  
+  
+Some questions from the above arise with the motors being considered. Do either the servo or the encoded stepper feed their position to the Arduino?  
