@@ -1,6 +1,6 @@
 Separate the To Do list with the components list. Components in wiki and to do with projects?  
   
-Found some projects about inverted pendulums below:
+Found some projects about inverted pendulums below:  
 https://github.com/VinF/deer/wiki/Pendulum-environment  
 https://github.com/TimotheeSimon/PenduleInverse  
 https://github.com/0x0agon/2-axis-inverted-bot  
