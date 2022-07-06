@@ -1,6 +1,6 @@
 Issues will be tasks by phase  
   
-Projects will be components  
+Projects will be components, maybe star the components that are broken up into high level steps  
   
 or  
   
