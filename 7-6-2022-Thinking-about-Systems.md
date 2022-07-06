@@ -14,6 +14,6 @@ Should <>Code be organized by **phase** or by components? Seems like classically
  
 Need to at least nail down LQR methodology before buying and building. Need to know system's position, velocity of base and angle, angular velocity of pendulum.  
   
-Of the two final options pointed out in the log from 7/5, the servo will be referred to as a servo and the stepper-servo will be referred to as an encoded stepper. If using the servo, it will be geared down to 1:3 or 1:4 because the torque is a constant 1.2Nm for 0 to 3000 rpm.   
+Of the two final options pointed out in the log from 7/5, the servo will be referred to as a servo and the stepper-servo will be referred to as an encoded stepper. The servo, if I understand it correctly, is actually a brushless DC motor and encoder using PID to act as a servo. If using the servo, it will be geared down to 1:3 or 1:4 because the torque is a constant 1.2Nm for 0 to 3000 rpm.   
   
 Some questions from the above arise with the motors being considered. Do either the servo or the encoded stepper feed their position to the Arduino?  
