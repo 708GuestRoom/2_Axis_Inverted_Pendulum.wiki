@@ -1,4 +1,4 @@
-Issues will be tasks  
+Issues will be tasks by phase  
   
 Projects will be components  
   
