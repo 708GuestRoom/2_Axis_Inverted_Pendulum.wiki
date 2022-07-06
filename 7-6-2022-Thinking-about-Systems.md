@@ -20,4 +20,6 @@ Of the two final options pointed out in the log from 7/5, the servo will be refe
   
 Some questions from the above arise with the motors being considered. Do either the servo or the encoded stepper feed their position to the Arduino?  
   
-Same problems from the capstone, how to accelerate two stepper motors separately while also keeping track of current location, velocity all while calculating new accelerations based on LQR K gains.   
+Same problems from the capstone, how to accelerate two stepper motors separately while also keeping track of current location, velocity all while calculating new accelerations based on LQR K gains. If committed to using one Arduino, I think the key is to use the tone function or to use Simulink and MATLAB.  
+  
+Should I just one one Arduino per axis? That would likely be the easiest solution.    
