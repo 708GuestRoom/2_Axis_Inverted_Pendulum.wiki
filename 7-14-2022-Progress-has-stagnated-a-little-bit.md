@@ -1,0 +1,1 @@
+Progress has stagnated a little bit, and I think it's because I haven't set hard deadlines as to when things should get done. Also, should I first make a one axis pendulum? Like in the capstone project?
