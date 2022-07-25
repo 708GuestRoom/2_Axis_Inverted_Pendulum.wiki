@@ -1,0 +1,1 @@
+I have settled on ODrive for now. I will build a 1 axis prototype with an ODrive and get that to balance. 
