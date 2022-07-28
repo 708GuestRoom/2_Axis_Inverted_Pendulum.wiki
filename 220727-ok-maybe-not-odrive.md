@@ -10,4 +10,8 @@ Now I'm really not sure what to do.
   
 Need "gimbal" motors.  
   
-https://aerialpixels.com/product-category/motors/brushless-gimbal-motors/
+https://aerialpixels.com/product-category/motors/brushless-gimbal-motors/  
+  
+https://www.youtube.com/watch?v=CWzuBoYLISY  
+ 
+Maybe odrive with expensive BLDC motors?
