@@ -6,4 +6,6 @@ Interesting product I found:
   
 https://www.youtube.com/watch?v=OZvjfbpXpro&t=1308s  
   
-Now I'm really not sure what to do. 
+Now I'm really not sure what to do.  
+  
+Need "gimbal" motors. 
