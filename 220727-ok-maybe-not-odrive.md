@@ -8,4 +8,6 @@ https://www.youtube.com/watch?v=OZvjfbpXpro&t=1308s
   
 Now I'm really not sure what to do.  
   
-Need "gimbal" motors. 
+Need "gimbal" motors.  
+  
+https://aerialpixels.com/product-category/motors/brushless-gimbal-motors/
