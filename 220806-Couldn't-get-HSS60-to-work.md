@@ -1,1 +1,0 @@
-Ok unfortunately, HSS60 does not have a POS out. Also, you can't tune it. Also, I didn't know closed looped steppers still used PID. I need to buy another closed loop stepper with a POS out and try again. 
